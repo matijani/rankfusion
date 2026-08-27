@@ -16,8 +16,8 @@ in under a minute.
 Not on PyPI. Clone it, or point pip at the repository:
 
 ```
-git clone https://github.com/matijani/matijani
-cd matijani
+git clone https://github.com/matijani/rankfusion
+cd rankfusion
 pip install -e ".[dev]"
 ```
 
