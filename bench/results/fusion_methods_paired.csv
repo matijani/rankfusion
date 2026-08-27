@@ -1,0 +1,4 @@
+comparison,delta,paired_se,sigmas,changed_queries
+rrf k=60 vs linear minmax,0.005,0.0012,4.2,188
+rrf k=60 vs linear zscore,0.0115,0.0015,7.6,266
+rrf k=60 vs linear raw,0.0534,0.0031,17.2,402

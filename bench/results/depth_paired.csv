@@ -1,0 +1,5 @@
+comparison,delta,paired_se,sigmas,changed_queries
+"depth 1000 vs 200, k=60",0.0008,0.0008,1.0,108
+"depth 200 vs 50, k=60",0.004,0.0011,3.6,164
+"depth 50 vs 10, k=60",0.0172,0.0016,11.0,277
+"depth 1000 vs 200, k=20",-0.0006,0.0003,2.0,16

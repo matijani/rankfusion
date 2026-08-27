@@ -1,0 +1,5 @@
+comparison,delta,paired_se,sigmas,changed_queries
+"rrf w=1,1 k=60 vs visual alone",-0.0049,0.0031,1.6,388
+"rrf w=1,1 k=20 vs visual alone",0.0101,0.0027,3.7,373
+"rrf w=.8,.2 k=60 vs visual alone",0.0218,0.0017,12.5,315
+"rrf w=.8,.2 k=60 vs rrf w=1,1 k=60",0.0266,0.0027,9.8,382

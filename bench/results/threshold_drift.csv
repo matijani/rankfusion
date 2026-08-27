@@ -1,0 +1,7 @@
+config,kept_raw_cut,kept_normalized_cut
+"k=60 w=1,1 (tuned here)",9.6,9.6
+"k=20 w=1,1",68.5,2.9
+"k=200 w=1,1",0.0,29.4
+"k=60 w=.8,.2",0.0,27.6
+"k=60 w=.8,.2 lexical down",0.0,45.4
+"k=60 w=1,1 lexical down",0.0,45.4
